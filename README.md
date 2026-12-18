@@ -10,6 +10,7 @@ Based in Taiwan · open to roles in **Singapore** and **Taiwan**.
 - **[my-website](https://github.com/u88803494/my-website)** — my personal site and blog (Next.js, MDX), with AI tools built in
 - **[buddhistShop](https://github.com/u88803494/buddhistShop)** — responsive e-commerce front end built from a Figma design
 - **[henry-game-mods](https://github.com/u88803494/henry-game-mods)** — Python tooling for Age of Empires II / Troy mods: cleans messy game data and verifies the result
+- **[dictionary](https://github.com/u88803494/dictionary)** — 新典, a Chinese dictionary on the Moedict API (Next.js, Redux, TypeScript), with a [live demo](https://dictionary-u88803494.vercel.app)
 
 ## Tech
 Next.js · React · TypeScript · Tailwind · Node.js · Python · Supabase / Prisma · Vercel · AI coding workflows (Claude Code)
